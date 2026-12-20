@@ -1,5 +1,5 @@
 /*
-We perform the elimination procedure described in Section 7 "First case solutions".
+We perform the elimination procedure described in Section 7 "First case solutions" using the approach developped in the Appendix.
 
 For each prime R_MIN <= r < R_LIMIT and each even weight 8 <= k <= r+1 with k=12 omitted, we use the list of auxialliary primes provided by the file Data_Legendre.m to check the numerical criterion from the Appendix.
 */

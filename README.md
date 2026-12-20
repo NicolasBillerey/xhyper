@@ -6,7 +6,7 @@ Remark: The programs were run using Magma V2.28-9 either on a 2.35/3.35 Ghz 32 c
 Last modifications: April 16, 2025
 
 ********************************
-Darmon's program - Volume I - signature (11,11,p) (<a href="https://arxiv.org/abs/2205.15861">arXiv:2205.15861</a>)
+## Darmon's program - Volume I - signature (11,11,p) (<a href="https://arxiv.org/abs/2205.15861">arXiv:2205.15861</a>)
 ********************************
 
 **We warn the reader that the <a href="https://doi.org/10.1515/crelle-2025-0014">published version</a> of this work (Crelle's journal) is shorter and the numbering is different.**
@@ -73,7 +73,7 @@ For more details on the timings, see output files in the corresponding folder.
 
 
 ********************************
-Legendre descent
+## Legendre descent
 ********************************
 
 
