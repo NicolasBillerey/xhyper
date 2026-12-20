@@ -1,9 +1,9 @@
 # On Darmon's program for the generalized Fermat equation
-Electronic resources for the series of papers `On Darmon's program for the generalized Fermat equation' vol. I and II by Nicolas Billerey, Imin Chen, Luis Dieulefait, and Nuno Freitas.
+Electronic resources for the series of papers `On Darmon's program for the generalized Fermat equation' vol. I and II, and |`Legendre descent for generalized Fermat equations' by Nicolas Billerey, Imin Chen, Luis Dieulefait, and Nuno Freitas.
 
 Remark: The programs were run using Magma V2.28-9 either on a 2.35/3.35 Ghz 32 core AMD EPYC 7452 machine with 512 Gb from Laboratoire de Mathématiques Blaise Pascal in Université Clermont Auvergne or on a personal computer.
 
-Last modifications: April 16, 2025
+Last modifications: Decembre, 20 2026
 
 ********************************
 ## Darmon's program - Volume I - signature (11,11,p) (<a href="https://arxiv.org/abs/2205.15861">arXiv:2205.15861</a>)
